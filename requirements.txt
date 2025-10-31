@@ -1,0 +1,3 @@
+py-telegram-bot-api
+httpx
+python-dotenv
